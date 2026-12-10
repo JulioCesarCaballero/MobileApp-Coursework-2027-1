@@ -14,9 +14,11 @@
 ---
 ### 🎬 Demo video
 
-[![EduTycoon demo: day/night cycle, decision events and CI]
+[![EduTycoon demo: day/night cycle, decision events and CI](https://img.youtube.com/vi/moZpKvzN_bs/hqdefault.jpg)](https://youtu.be/moZpKvzN_bs)
 
 ▶️ [Watch the demo on YouTube](https://youtu.be/moZpKvzN_bs): the day/night cycle, decision events, purchase rule, autosave and CI running in the game.
+
+---
 
 ## Highlights
 
