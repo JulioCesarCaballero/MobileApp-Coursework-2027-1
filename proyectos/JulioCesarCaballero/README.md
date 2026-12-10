@@ -12,6 +12,11 @@
 | 🤝 Team role | Integrator for a 4-person team: reviewed and merged teammates' PRs |
 
 ---
+### 🎬 Demo video
+
+[![EduTycoon demo: day/night cycle, decision events and CI]
+
+▶️ [Watch the demo on YouTube](https://youtu.be/moZpKvzN_bs): the day/night cycle, decision events, purchase rule, autosave and CI running in the game.
 
 ## Highlights
 
