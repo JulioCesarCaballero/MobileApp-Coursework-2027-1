@@ -11,6 +11,19 @@
 | 📦 Largest delivery | Integrated release PR to the course repo: **39 files, +4,194 lines** |
 | 🤝 Team role | Integrator for a 4-person team: reviewed and merged teammates' PRs |
 
+## 🎬 Demo video
+
+<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/hqdefault.jpg" width="480" alt="EduTycoon demo video"></a>
+
+▶️ [Watch the demo on YouTube](https://youtu.be/moZpKvzN_bs). It shows the day/night cycle, decision events, purchase rule, autosave and CI running in the game.
+
+## 📸 Screenshots
+
+| EduTycoon on an Android device | Game cycle architecture | CI on a pull request |
+|---|---|---|
+| <img src="docs/img/edutycoon-gameplay.jpg" width="260" alt="EduTycoon running on an Android device"> | <img src="docs/img/edutycoon-game-cycle-architecture.png" width="260" alt="Game cycle architecture"> | <img src="docs/img/edutycoon-ci-checks.png" width="260" alt="CI checks passing"> |
+| The HUD shows money, students and reputation. | My day/night, decision and autosave engines plug into this cycle. | The tests and the build pass before merge. |
+
 ---
 
 ## Highlights

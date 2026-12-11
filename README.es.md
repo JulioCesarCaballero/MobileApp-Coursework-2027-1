@@ -55,13 +55,39 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 </details>
 
-<details>
+<details open>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 <br>
 
-| Proyecto | Qué se entrega | Ficha |
-|---|---|---|
-| EduTycoon | Ciclo día/noche, eventos de decisión, regla de compra, autoguardado y CI (Kotlin y libGDX); 37 pruebas unitarias · [PR integrado #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Ver](proyectos/JulioCesarCaballero/README.md) |
+<table>
+<tr>
+<td width="300" align="center" valign="top">
+<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="280" loading="lazy" alt="Video de demostración de EduTycoon"></a>
+<br>
+<sub>▶️ <a href="https://youtu.be/moZpKvzN_bs"><b>Ver la demostración en YouTube</b></a></sub>
+</td>
+<td valign="top">
+<h3>🏫 EduTycoon · IPN Tycoon</h3>
+<sub>Juego tycoon isométrico para Android · Kotlin · libGDX · Room · prueba cerrada de Google Play (versión 1.4)</sub>
+<br><br>
+<b>Mis aportaciones</b>
+<ul>
+<li>🌗 <b>Ciclo día/noche</b> · economía nocturna, luces del campus pagadas y resumen al amanecer</li>
+<li>🎲 <b>Eventos de decisión</b> · dilemas que cambian dinero por reputación</li>
+<li>🛡️ <b>Regla de compra</b> · el jugador nunca gasta más de lo que tiene</li>
+<li>💾 <b>Autoguardado</b> · al terminar el ciclo, al minimizar y al salir</li>
+<li>⚙️ <b>CI para Android</b> · pruebas y APK de depuración en cada pull request</li>
+</ul>
+<b>37 pruebas unitarias</b> · <b>entrega integrada: 39 archivos</b> · <b>integrador del equipo</b>
+</td>
+</tr>
+</table>
+
+<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-gameplay.jpg" width="250" loading="lazy" alt="EduTycoon funcionando en un dispositivo Android">
+<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-game-cycle-architecture.png" width="250" loading="lazy" alt="Arquitectura del ciclo de juego">
+<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-ci-checks.png" width="250" loading="lazy" alt="Checks de CI aprobados en un pull request">
+
+📄 <a href="proyectos/JulioCesarCaballero/README.md"><b>Ficha completa del proyecto</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13">PR integrado #13</a>
 
 </details>
 

@@ -55,13 +55,39 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 </details>
 
-<details>
+<details open>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 <br>
 
-| Project | What is submitted | Page |
-|---|---|---|
-| EduTycoon | Day/night cycle, decision events, purchase rule, autosave and CI (Kotlin and libGDX); 37 unit tests · [integrated PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Open](proyectos/JulioCesarCaballero/README.md) |
+<table>
+<tr>
+<td width="300" align="center" valign="top">
+<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="280" loading="lazy" alt="EduTycoon demo video"></a>
+<br>
+<sub>▶️ <a href="https://youtu.be/moZpKvzN_bs"><b>Watch the demo on YouTube</b></a></sub>
+</td>
+<td valign="top">
+<h3>🏫 EduTycoon · IPN Tycoon</h3>
+<sub>Isometric tycoon game for Android · Kotlin · libGDX · Room · Google Play closed testing (release 1.4)</sub>
+<br><br>
+<b>My contributions</b>
+<ul>
+<li>🌗 <b>Day/night cycle</b> · night economy, paid campus lights and dawn report</li>
+<li>🎲 <b>Decision events</b> · dilemmas that trade money against reputation</li>
+<li>🛡️ <b>Purchase rule</b> · the player can never spend more than they have</li>
+<li>💾 <b>Autosave</b> · on cycle end, background and exit</li>
+<li>⚙️ <b>Android CI</b> · tests and debug APK on every pull request</li>
+</ul>
+<b>37 unit tests</b> · <b>integrated release: 39 files</b> · <b>team integrator</b>
+</td>
+</tr>
+</table>
+
+<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-gameplay.jpg" width="250" loading="lazy" alt="EduTycoon running on an Android device">
+<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-game-cycle-architecture.png" width="250" loading="lazy" alt="Game cycle architecture">
+<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-ci-checks.png" width="250" loading="lazy" alt="CI checks passing on a pull request">
+
+📄 <a href="proyectos/JulioCesarCaballero/README.md"><b>Full project page</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13">Integrated PR #13</a>
 
 </details>
 
