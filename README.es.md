@@ -59,35 +59,86 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 <br>
 
-<table>
+<p align="center"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-banner.svg" width="100%" alt="EduTycoon · IPN Tycoon"></p>
+<p align="center"><img src="https://img.shields.io/badge/Kotlin-libGDX-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin: libGDX"> <img src="https://img.shields.io/badge/Android-Google%20Play%201.4-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: Google Play 1.4"> <img src="https://img.shields.io/badge/Pruebas%20unitarias-37-2EA043?style=for-the-badge" alt="Pruebas unitarias: 37"> <img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI: GitHub Actions"></p>
+
+<table align="center">
 <tr>
-<td width="300" align="center" valign="top">
-<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="280" loading="lazy" alt="Video de demostración de EduTycoon"></a>
+<td width="320" align="center" valign="middle">
+<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="300" loading="lazy" alt="Video de demostración de EduTycoon"></a>
 <br>
 <sub>▶️ <a href="https://youtu.be/moZpKvzN_bs"><b>Ver la demostración en YouTube</b></a></sub>
 </td>
-<td valign="top">
-<h3>🏫 EduTycoon · IPN Tycoon</h3>
+<td valign="middle">
 <sub>Juego tycoon isométrico para Android · Kotlin · libGDX · Room · prueba cerrada de Google Play (versión 1.4)</sub>
 <br><br>
-<b>Mis aportaciones</b>
-<ul>
-<li>🌗 <b>Ciclo día/noche</b> · economía nocturna, luces del campus pagadas y resumen al amanecer</li>
-<li>🎲 <b>Eventos de decisión</b> · dilemas que cambian dinero por reputación</li>
-<li>🛡️ <b>Regla de compra</b> · el jugador nunca gasta más de lo que tiene</li>
-<li>💾 <b>Autoguardado</b> · al terminar el ciclo, al minimizar y al salir</li>
-<li>⚙️ <b>CI para Android</b> · pruebas y APK de depuración en cada pull request</li>
-</ul>
-<b>37 pruebas unitarias</b> · <b>entrega integrada: 39 archivos</b> · <b>integrador del equipo</b>
+Diseñé y entregué los sistemas que le dan al juego <b>tiempo, decisiones, reglas económicas y persistencia</b>. También configuré el CI del equipo e integré la versión de la Entrega 3.
+<br><br>
+<b>37 pruebas unitarias · 4 sistemas de juego · entrega integrada: 39 archivos · integrador del equipo</b>
 </td>
 </tr>
 </table>
+<br>
 
-<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-gameplay.jpg" width="250" loading="lazy" alt="EduTycoon funcionando en un dispositivo Android">
-<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-game-cycle-architecture.png" width="250" loading="lazy" alt="Arquitectura del ciclo de juego">
-<img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-ci-checks.png" width="250" loading="lazy" alt="Checks de CI aprobados en un pull request">
+<h3 align="center">🌗 Ciclo día/noche</h3>
+<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/31"><img src="https://img.shields.io/badge/Pull%20request-%2331-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #31"></a></p>
 
-📄 <a href="proyectos/JulioCesarCaballero/README.md"><b>Ficha completa del proyecto</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13">PR integrado #13</a>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-01-day.jpg" width="300" loading="lazy" alt="Campus de día con el reloj del juego"><br><sub>Campus de día con el reloj del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-02-sunset.jpg" width="300" loading="lazy" alt="Atardecer: cielo naranja y tono cálido"><br><sub>Atardecer: cielo naranja y tono cálido</sub></td></tr><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="300" loading="lazy" alt="Noche: estrellas y el botón “Encender luces”"><br><sub>Noche: estrellas y el botón “Encender luces”</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-04-dawn-summary.jpg" width="300" loading="lazy" alt="Resumen al amanecer, a las 06:00"><br><sub>Resumen al amanecer, a las 06:00</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Un reloj del juego va de 06:00 a 06:00 (4 ciclos por día) y muestra <i>Día N · HH:MM</i> en el HUD. El cielo pasa por 8 colores, las nubes se desplazan, aparecen las estrellas y el mapa se oscurece hasta 60 %. De noche los edificios producen a la <b>mitad</b>, salvo que el jugador pague por encender las luces del campus; el precio crece con el campus. Al amanecer, un resumen muestra el dinero ganado, el gastado, el balance y el cambio de reputación.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>Antes, todos los ciclos se veían y se jugaban igual, y el mapa estaba sobre un fondo negro. Ahora el tiempo le da ritmo al juego y una decisión económica real cada noche, y el resumen diario convierte los números en retroalimentación útil para el jugador.</td>
+</tr>
+</table>
+<br>
+
+<h3 align="center">🎲 Eventos de decisión</h3>
+<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/15"><img src="https://img.shields.io/badge/Pull%20request-%2315-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #15"></a></p>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg" width="560" loading="lazy" alt="Ventana de decisión con sus opciones"><br><sub>Ventana de decisión con sus opciones</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Al terminar un ciclo, el motor puede lanzar un dilema (50 % de probabilidad, máximo 3 por día de juego), elegido solo entre los eventos que desbloquea el tamaño del campus. Por ejemplo: un soborno de un inspector, el patrocinio de una refresquera, ser sede de un hackathon nacional, un recorte de presupuesto o una donación condicionada. La ventana <b>pausa el juego</b>, muestra el efecto de cada opción en dinero y reputación, y deshabilita las que el jugador no puede pagar.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>Hasta entonces el jugador solo compraba edificios y esperaba. Los dilemas agregan las decisiones morales y estratégicas de un Director General, y la reputación se vuelve algo que el jugador administra a propósito. La fuente aleatoria se inyecta, así que las 8 pruebas son deterministas.</td>
+</tr>
+</table>
+<br>
+
+<h3 align="center">🛡️ Regla de compra</h3>
+<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/7"><img src="https://img.shields.io/badge/Pull%20request-%237-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #7"></a></p>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="300" loading="lazy" alt="Costo, saldo y saldo después de comprar"><br><sub>Costo, saldo y saldo después de comprar</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-02-purchase-done.jpg" width="300" loading="lazy" alt="Resultado después de comprar"><br><sub>Resultado después de comprar</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Una regla pura devuelve uno de tres resultados: <code>Permitida</code> (con el saldo restante), <code>SaldoInsuficiente</code> (con lo que falta) o <code>NivelMaximo</code>. La ventana del edificio muestra el costo, el saldo actual y el saldo después de la compra. Si no alcanza, el botón de compra se deshabilita y se muestra cuánto falta; la ventana se actualiza si el saldo cambia mientras está abierta.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>El jugador se enteraba de que no le alcanzaba hasta después de pulsar comprar. Ahora el juego se lo explica antes, y la regla vive en un solo lugar cubierto por 10 pruebas que el equipo después amplió con validaciones de rival y de conocimiento.</td>
+</tr>
+</table>
+<br>
+
+<h3 align="center">💾 Autoguardado</h3>
+<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/18"><img src="https://img.shields.io/badge/Pull%20request-%2318-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #18"></a></p>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-01-before-exit.jpg" width="300" loading="lazy" alt="Antes de salir del juego"><br><sub>Antes de salir del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-02-after-reload.jpg" width="300" loading="lazy" alt="El mismo espacio después de cargarlo"><br><sub>El mismo espacio después de cargarlo</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>El juego guarda en el espacio actual al terminar cada ciclo, cuando la app pasa a segundo plano (<code>pause()</code>) y cuando el jugador sale de la partida (<code>hide()</code>). Un candado evita que dos guardados corran al mismo tiempo. Está cubierto por 5 pruebas con un gestor de guardado simulado.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>El progreso solo se guardaba desde el menú de pausa, así que salir del juego o cerrar la app perdía los cambios recientes. En un celular el sistema puede cerrar la app en cualquier momento; el guardado automático es lo que permite jugar en sesiones cortas sin perder nada.</td>
+</tr>
+</table>
+<br>
+
+<h3 align="center">⚙️ La ingeniería detrás</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-game-cycle-architecture.png" width="340" loading="lazy" alt="Arquitectura del ciclo de juego: mis motores se conectan a este ciclo"><br><sub>Arquitectura del ciclo de juego: mis motores se conectan a este ciclo</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-ci-checks.png" width="340" loading="lazy" alt="Checks de CI aprobados antes del merge"><br><sub>Checks de CI aprobados antes del merge</sub></td></tr></table>
+
+<p align="center">Todos los motores son independientes de libGDX, así que corren en pruebas unitarias de JVM. Configuré el flujo de GitHub Actions que corre las pruebas y compila el APK en cada pull request (<a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/9">PR #9</a>), dibujé los diagramas de arquitectura (<a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/4">PR #4</a>), revisé y fusioné los PR de mis compañeros y entregué la versión integrada de la Entrega 3.</p>
+
+<p align="center">📄 <a href="proyectos/JulioCesarCaballero/README.md"><b>Ficha completa del proyecto</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13">PR integrado #13</a></p>
 
 </details>
 
