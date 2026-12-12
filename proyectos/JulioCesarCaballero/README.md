@@ -23,7 +23,7 @@
 
 ### 1. Day/night cycle: a real-time simulation that drives the game economy · [PR #31](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/31)
 
-<p align="center"><img src="docs/img/dn-01-day.jpg" width="200" alt="Daytime campus with the clock"> <img src="docs/img/dn-02-sunset.jpg" width="200" alt="Sunset"> <img src="docs/img/dn-03-night-lights.jpg" width="200" alt="Night with the lights button"> <img src="docs/img/dn-04-dawn-summary.jpg" width="200" alt="Dawn summary"></p>
+<p align="center"><img src="docs/img/dn-01-day.jpg" width="260" alt="Day with the in-game clock"> <img src="docs/img/dn-03-night-lights.jpg" width="260" alt="Night with campus lights"> <img src="docs/img/dn-04-dawn-summary.jpg" width="260" alt="Dawn summary"></p>
 
 I made time a core game mechanic. Each game day runs from 06:00 to 06:00 on an in-game clock.
 
@@ -45,7 +45,7 @@ A rules engine fires up to 3 dilemmas per game day and plugs into the game loop 
 
 ### 3. Purchase rule: domain rules enforced in one place · [PR #7](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/7)
 
-<p align="center"><img src="docs/img/pc-01-building-window.jpg" width="260" alt="Building window"> <img src="docs/img/pc-02-purchase-done.jpg" width="260" alt="Result after buying"></p>
+<p align="center"><img src="docs/img/pc-01-building-window.jpg" width="480" alt="Not enough money: missing amount and disabled button"></p>
 
 I modeled every purchase as a typed result (`Permitida`, `SaldoInsuficiente`, `NivelMaximo`), so the player can never spend more than they have.
 

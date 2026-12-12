@@ -83,7 +83,7 @@ Diseñé y entregué los sistemas que le dan al juego <b>tiempo, decisiones, reg
 <h3 align="center">🌗 Ciclo día/noche</h3>
 <p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/31"><img src="https://img.shields.io/badge/Pull%20request-%2331-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #31"></a></p>
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-01-day.jpg" width="300" loading="lazy" alt="Campus de día con el reloj del juego"><br><sub>Campus de día con el reloj del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-02-sunset.jpg" width="300" loading="lazy" alt="Atardecer: cielo naranja y tono cálido"><br><sub>Atardecer: cielo naranja y tono cálido</sub></td></tr><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="300" loading="lazy" alt="Noche: estrellas y el botón “Encender luces”"><br><sub>Noche: estrellas y el botón “Encender luces”</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-04-dawn-summary.jpg" width="300" loading="lazy" alt="Resumen al amanecer, a las 06:00"><br><sub>Resumen al amanecer, a las 06:00</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-01-day.jpg" width="280" loading="lazy" alt="Día: cielo, nubes y el reloj del juego"><br><sub>Día: cielo, nubes y el reloj del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="280" loading="lazy" alt="Noche: estrellas y luces del campus encendidas"><br><sub>Noche: estrellas y luces del campus encendidas</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-04-dawn-summary.jpg" width="280" loading="lazy" alt="Resumen del día al amanecer"><br><sub>Resumen del día al amanecer</sub></td></tr></table>
 
 <table align="center">
 <tr>
@@ -109,7 +109,7 @@ Diseñé y entregué los sistemas que le dan al juego <b>tiempo, decisiones, reg
 <h3 align="center">🛡️ Regla de compra</h3>
 <p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/7"><img src="https://img.shields.io/badge/Pull%20request-%237-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #7"></a></p>
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="300" loading="lazy" alt="Costo, saldo y saldo después de comprar"><br><sub>Costo, saldo y saldo después de comprar</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-02-purchase-done.jpg" width="300" loading="lazy" alt="Resultado después de comprar"><br><sub>Resultado después de comprar</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="560" loading="lazy" alt="Sin dinero suficiente: la ventana muestra cuánto falta y deshabilita el botón"><br><sub>Sin dinero suficiente: la ventana muestra cuánto falta y deshabilita el botón</sub></td></tr></table>
 
 <table align="center">
 <tr>
@@ -122,7 +122,7 @@ Diseñé y entregué los sistemas que le dan al juego <b>tiempo, decisiones, reg
 <h3 align="center">💾 Autoguardado</h3>
 <p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/18"><img src="https://img.shields.io/badge/Pull%20request-%2318-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #18"></a></p>
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-01-before-exit.jpg" width="300" loading="lazy" alt="Antes de salir del juego"><br><sub>Antes de salir del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-02-after-reload.jpg" width="300" loading="lazy" alt="El mismo espacio después de cargarlo"><br><sub>El mismo espacio después de cargarlo</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-01-before-exit.jpg" width="340" loading="lazy" alt="El campus antes de salir del juego"><br><sub>El campus antes de salir del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-02-after-reload.jpg" width="340" loading="lazy" alt="Espacios de guardado en el menú para volver a cargar"><br><sub>Espacios de guardado en el menú para volver a cargar</sub></td></tr></table>
 
 <table align="center">
 <tr>

@@ -83,7 +83,7 @@ I designed and shipped the systems that give the game <b>time, choices, economic
 <h3 align="center">🌗 Day/night cycle</h3>
 <p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/31"><img src="https://img.shields.io/badge/Pull%20request-%2331-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #31"></a></p>
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-01-day.jpg" width="300" loading="lazy" alt="Daytime campus with the in-game clock"><br><sub>Daytime campus with the in-game clock</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-02-sunset.jpg" width="300" loading="lazy" alt="Sunset: orange sky and warm tint"><br><sub>Sunset: orange sky and warm tint</sub></td></tr><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="300" loading="lazy" alt="Night: stars and the “Encender luces” button"><br><sub>Night: stars and the “Encender luces” button</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-04-dawn-summary.jpg" width="300" loading="lazy" alt="Dawn summary at 06:00"><br><sub>Dawn summary at 06:00</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-01-day.jpg" width="280" loading="lazy" alt="Day: sky, clouds and the in-game clock"><br><sub>Day: sky, clouds and the in-game clock</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="280" loading="lazy" alt="Night: stars and campus lights on"><br><sub>Night: stars and campus lights on</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-04-dawn-summary.jpg" width="280" loading="lazy" alt="Dawn summary of the day"><br><sub>Dawn summary of the day</sub></td></tr></table>
 
 <table align="center">
 <tr>
@@ -109,7 +109,7 @@ I designed and shipped the systems that give the game <b>time, choices, economic
 <h3 align="center">🛡️ Purchase rule</h3>
 <p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/7"><img src="https://img.shields.io/badge/Pull%20request-%237-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #7"></a></p>
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="300" loading="lazy" alt="Cost, balance and balance after purchase"><br><sub>Cost, balance and balance after purchase</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-02-purchase-done.jpg" width="300" loading="lazy" alt="Result after buying"><br><sub>Result after buying</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="560" loading="lazy" alt="Not enough money: the window shows the missing amount and disables the button"><br><sub>Not enough money: the window shows the missing amount and disables the button</sub></td></tr></table>
 
 <table align="center">
 <tr>
@@ -122,7 +122,7 @@ I designed and shipped the systems that give the game <b>time, choices, economic
 <h3 align="center">💾 Autosave</h3>
 <p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/18"><img src="https://img.shields.io/badge/Pull%20request-%2318-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #18"></a></p>
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-01-before-exit.jpg" width="300" loading="lazy" alt="Before leaving the game"><br><sub>Before leaving the game</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-02-after-reload.jpg" width="300" loading="lazy" alt="Same slot after reloading"><br><sub>Same slot after reloading</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-01-before-exit.jpg" width="340" loading="lazy" alt="Campus before leaving the game"><br><sub>Campus before leaving the game</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-02-after-reload.jpg" width="340" loading="lazy" alt="Save slots in the menu to load it again"><br><sub>Save slots in the menu to load it again</sub></td></tr></table>
 
 <table align="center">
 <tr>
