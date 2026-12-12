@@ -23,7 +23,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 ## Catálogo del semestre
 
-**3 portafolios · 6 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
+**4 portafolios · 8 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -52,6 +52,29 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 <img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Guardián de las Sombras">
 <img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: aviso del HUD corregido">
 <img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: menú principal">
+
+</details>
+
+<details>
+<summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="320" loading="lazy" alt="EduTycoon"></a>
+      <br><b>EduTycoon</b>
+      <br><sub>QA en celular físico (CP-R12 a CP-R14) y declaración de IA del PR de dificultad del rival · Kotlin y libGDX</sub>
+      <br><a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10">PR #10</a> · <a href="proyectos/Javier-Gamez/edu-tycoon/README.md">Ver ficha</a> · <a href="https://youtu.be/24CzgLC0EOA">▶ Ver video</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="320" loading="lazy" alt="Agenda IA"></a>
+      <br><b>Agenda IA</b>
+      <br><sub>Herramientas del agente para editar y borrar notas, y recordatorios pendientes · Kotlin y Compose</sub>
+      <br><a href="https://github.com/jesusGoliat/Agenda_AI/pull/7">PR #7</a> · <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8">PR #8</a> · <a href="proyectos/Javier-Gamez/agenda-ia/README.md">Ver ficha</a> · <a href="https://youtu.be/D8VQOgi1uKE">▶ Ver video</a>
+    </td>
+  </tr>
+</table>
 
 </details>
 
@@ -139,6 +162,62 @@ Diseñé y entregué los sistemas que le dan al juego <b>tiempo, decisiones, reg
 <p align="center">Todos los motores son independientes de libGDX, así que corren en pruebas unitarias de JVM. Configuré el flujo de GitHub Actions que corre las pruebas y compila el APK en cada pull request (<a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/9">PR #9</a>), dibujé los diagramas de arquitectura (<a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/4">PR #4</a>), revisé y fusioné los PR de mis compañeros y entregué la versión integrada de la Entrega 3.</p>
 
 <p align="center">📄 <a href="proyectos/JulioCesarCaballero/README.md"><b>Ficha completa del proyecto</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13">PR integrado #13</a></p>
+
+</details>
+
+<details>
+<summary><b>jesusGoliat</b> · 🎮 EduTycoon · 📅 Agenda IA</summary>
+<br>
+
+### 🎮 EduTycoon — Campus en ruta
+
+**Juego tycoon para Android con Kotlin + libGDX** · [Repositorio](https://github.com/jesusGoliat/EDU_Tycoon) · [Ficha](proyectos/jesusGoliat/edutycoon/README.md)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&logoColor=white)
+![libGDX](https://img.shields.io/badge/libGDX-1.14-E74A45)
+![Android](https://img.shields.io/badge/Android-API%2021%2B-3DDC84?logo=android&logoColor=white)
+
+Un tycoon de campus donde un Instituto Rival opcional compite por los alumnos. Mi trabajo:
+
+- 🛒 **Regla de compra:** impide comprar o mejorar por encima del saldo disponible, con pruebas unitarias y la CI del equipo.
+- 🤖 **Instituto Rival con IA:** modelo de cuota de mercado, máquina de estados con gdx-ai, HUD, migración de Room y pruebas.
+- 🎚️ **Dificultad y panel de inteligencia:** perfiles Fácil/Normal/Difícil, panel de próxima decisión, bitácora y simulador de balance.
+- 🧪 **Calidad:** 139 pruebas unitarias y QA en dispositivos Android físicos.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png" width="250" loading="lazy" alt="Victoria en EduTycoon"><br><sub>🏆 Victoria</sub> | <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png" width="250" loading="lazy" alt="Panel del rival"><br><sub>🤖 Panel del rival</sub> | <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png" width="250" loading="lazy" alt="Cuota de mercado"><br><sub>📊 Cuota de mercado</sub> |
+
+<p align="center">
+<a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="420" loading="lazy" alt="Video de EduTycoon"></a><br>
+<sub>▶ Ver el video de EduTycoon</sub>
+</p>
+
+---
+
+### 📅 Agenda IA — Asistente de agenda con IA
+
+**Asistente Android nativo con OpenAI y function calling** · [Repositorio](https://github.com/jesusGoliat/Agenda_AI) · [Ficha](proyectos/jesusGoliat/agenda-ia/README.md)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)
+![Room](https://img.shields.io/badge/Room-SQLite-3DDC84?logo=android&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai&logoColor=white)
+
+Una instrucción o comando de voz se convierte en acciones reales en el teléfono. Mi trabajo:
+
+- 🧠 **Agente:** OpenAI `gpt-4o-mini` con function calling, plan visible y una sola confirmación.
+- 📅 **Acciones en el teléfono:** eventos, alarmas, recordatorios, notas, historial, dictado y lectura en voz alta.
+- 💰 **Control de costos:** modo simulado sin red, topes de tokens y gasto, y costo de la API visible en la interfaz.
+- 🧪 **Calidad:** 56 pruebas del agente, plan de pruebas y documentación de instalación.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png" width="170" loading="lazy" alt="Plan del agente"><br><sub>✅ Plan con una confirmación</sub> | <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png" width="170" loading="lazy" alt="Recordatorio"><br><sub>⏰ Recordatorio</sub> | <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png" width="170" loading="lazy" alt="Historial del agente"><br><sub>🕘 Historial del agente</sub> |
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="420" loading="lazy" alt="Video de Agenda IA"></a><br>
+<sub>▶ Ver el video de Agenda IA</sub>
+</p>
 
 </details>
 
